@@ -2,6 +2,10 @@
 
 Each release is on GitHub with its full notes and the skill zip: [releases](https://github.com/mpwilso/loupe/releases).
 
+## [v0.8.2](https://github.com/mpwilso/loupe/releases/tag/v0.8.2), 2026-12-12
+
+- SKILL.md no longer says both to never show a failing story and to show the draft after five failed checker runs. The never-show rule now names that one exception, which the checker already enforced.
+
 ## [v0.8.1](https://github.com/mpwilso/loupe/releases/tag/v0.8.1), 2026-11-06
 
 - A look is now one read command from a short list, checked word by word: curl sending GET, wget printing to the screen, HTTPie with GET, psql or mysql with one SELECT, or kubectl get, describe or logs. Anything else is refused, and so is any shell character, such as `|`, `;`, `&&`, `>`, `$(` or a backtick, and any word that writes, even inside a word like `updateOne`.
