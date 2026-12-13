@@ -2,7 +2,7 @@
 
 Each release is on GitHub with its full notes and the skill zip: [releases](https://github.com/mpwilso/loupe/releases).
 
-## [v0.8.2](https://github.com/mpwilso/loupe/releases/tag/v0.8.2), 2026-12-12
+## [v0.8.2](https://github.com/mpwilso/loupe/releases/tag/v0.8.2), 2026-12-13
 
 - SKILL.md no longer says both to never show a failing story and to show the draft after five failed checker runs. The never-show rule now names that one exception, which the checker already enforced.
 
